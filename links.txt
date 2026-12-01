@@ -1,0 +1,9 @@
+https://youtube.com
+httpp://youtube.com
+https://youtube.com/testingerror
+https://outlook.live.com
+httpss://outlook.live.com
+https://outlook.live.com/testingerror
+https://gmail.com
+httpss://gmail.com
+https://gmail.com/testingerror
